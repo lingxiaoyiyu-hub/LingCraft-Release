@@ -1,23 +1,20 @@
 {
-  "latest_version": "6.1.0",
-  "release_date": "2026-12-02",
+  "latest_version": "6.1.1",
+  "release_date": "2026-12-03",
   "force_update": false,
-  "title": "零创 v6.1.0 · 公众号合并直发、视频画面升级与零零小助手",
+  "title": "零创 v6.1.1 · 更新流程优化、二创防查重强化与多平台规则热适配",
   "changelog": [
-    "新增了公众号多篇合并发表，最多 8 篇合为一条多图文，支持关闭群发保护后免扫码直发",
-    "新增了「零零」软件使用小助手，点侧栏零零可按页面快捷提问或直接咨询功能用法",
-    "新增了文章「一键排版美化」与公众号排版工作台，可预览换主题并锁死正文发稿字号",
-    "新增了视频模糊画框、顶部进度条与电影暗角特效，默认自动开启提升过审率与观感",
-    "新增了软件内免向导一键原地升级，后续版本更新无需再手动点安装向导",
-    "修复了公众号自动封面竖图裁头、多图文次条偶发漏封面及直接发表弹窗不生效的问题",
-    "修复了文章批量下载时浏览器标签页意外关闭导致任务中断报错的问题",
-    "优化了视频片头片尾默认 0.2 秒停顿吸附裁剪与收尾淡出，防切断人声与结尾突兀"
+    "修复了百家号视频发布在网络异常时先空启动浏览器才报错的问题，现提前拦截并明确提示",
+    "修复了小说章节生成与设定提取偶发报错信息不明确的问题，异常状态提示更清晰",
+    "优化了软件内更新安装流程，下载校验完成后自动弹出标准安装向导并预填原安装目录，升级更稳定可控",
+    "优化了爆文二创的改写防查重能力，强制重构开头切入与段落编排，降低与原文结构相似度",
+    "优化了爆文下载、多平台发布与小说创作的云端规则适配，平台页面改版时可即时热更新"
   ],
-  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.0.exe",
+  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.1.exe",
   "hot_update_zip_url": "",
   "min_hot_update_version": "3.5.14",
-  "sha256": "67d81ad1c553129bf7a4632a07d2e2525102c831d2ffe5981725754a09551676",
+  "sha256": "17904f84f8f1694d3aa900c2e8e0a2539a554e1e5266598d62b8fa15941c8c5c",
   "announcement": null,
   "sha256_zip": "",
-  "manifest_sig": "lzJjO8Z38VfqOvlHYjCEHLbGZnTTal1oHtdSNpGOfDtrHEG8//XNsAgImy5KmvXYV+Kwh62hB+k/wwCdLY+7DA=="
+  "manifest_sig": "e9FWa1f5QhJOkSKFpmwxs1pzPDb0//2ZI2FpvhOCODIROj2Yhs7tG1umR7D7IYcvEohc2B0QlgUR0HUFtzdoDA=="
 }
