@@ -4,15 +4,15 @@
 
 > **核心差异点**：内置「必过朱雀」端侧 1.5B 本地文本润色——纯本机运行、不上传原文、不消耗云端模型额度；配合四套护眼主题与桌面小助手「零零」，界面所见即所得。
 
-![零创 LingCraft v6.1.0 全链路工作台总览](assets/promo_01_hero.png)
+![零创 LingCraft v6.1.1 全链路工作台总览](assets/promo_01_hero.png)
 
-## 立即下载（当前版本 v6.1.0）
+## 立即下载（当前版本 v6.1.1）
 
-- **[下载 LingCraft_Setup_v6.1.0.exe（安装向导版）](https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.0.exe)**
-  （483.5 MB ｜ Windows 10 / 11 64 位 ｜ 魔搭直链不限速 ｜ 自动覆盖升级免卸载）
-- 文件名：`LingCraft_Setup_v6.1.0.exe`
-- 文件大小：507,019,014 字节 / 483.5 MB
-- SHA-256：`67d81ad1c553129bf7a4632a07d2e2525102c831d2ffe5981725754a09551676`
+- **[下载 LingCraft_Setup_v6.1.1.exe（安装向导版）](https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.1.exe)**
+  （483.8 MB ｜ Windows 10 / 11 64 位 ｜ 魔搭直链不限速 ｜ 自动覆盖升级免卸载）
+- 文件名：`LingCraft_Setup_v6.1.1.exe`
+- 文件大小：507,332,448 字节 / 483.8 MB
+- SHA-256：`17904f84f8f1694d3aa900c2e8e0a2539a554e1e5266598d62b8fa15941c8c5c`
 - 海外与极客备用通道：[GitHub Releases 官方发行页面](https://github.com/lingxiaoyiyu-hub/LingCraft-Release/releases/latest)
 - 国内主源：[魔搭 ModelScope 发布页](https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases)
 
@@ -71,7 +71,7 @@
 
 ## 三步上手
 
-1. 下载并运行 `LingCraft_Setup_v6.1.0.exe` 进行安装（如遇 Windows SmartScreen 拦截：点「更多信息」→「仍要运行」）。
+1. 下载并运行 `LingCraft_Setup_v6.1.1.exe` 进行安装（如遇 Windows SmartScreen 拦截：点「更多信息」→「仍要运行」）。
 2. 完成激活即可进入工作台（老版本覆盖升级自动保留作品与登录状态；获取及详情见官网 [xcbot.cyou](https://xcbot.cyou)）。
 3. 跟着各板块内置的新手引导，在「AI 设置」选择内置模型或填入自备 API Key 即可开始创作。
 
@@ -91,6 +91,7 @@
 
 ## 更新日志
 
+- **v6.1.1**（2026-12-03）：修复百家号视频发布网络异常先空启浏览器与小说章节生成/设定提取偶发报错提示不清的问题；优化软件内更新安装流程（下载校验完成后自动弹出标准安装向导并预填原安装目录）、爆文二创改写防查重能力及爆文下载/多平台发布/小说创作云端规则热适配。
 - **v6.1.0**（2026-12-02）：新增微信公众号多篇合并直发（最多 8 篇合为一条多图文，关闭群发保护免扫码）、「零零」软件使用小助手（按页面快捷提问与换一换）、文章一键排版美化与公众号字号锁定、视频模糊画框/顶部进度条/暗角淡入默认开启及软件内免向导一键原地升级；修复公众号竖图封面裁头/次条漏封面/直接发表弹窗失灵与文章下载窗口关闭报错；优化视频片头片尾 0.2 秒停顿吸附裁剪。
 - **v6.0.3**（2026-11-25）：修复「AI 找选题」点击生成报错，以及「全网爆文」连续切换筛选错位、翻页误清勾选的问题。
 - **v6.0.2**（2026-11-25）：新增爆文按篇独立导出 Word、原文配图自动过滤关注横幅与分隔条、视频下载「停止下载」；优化原创与改写单遍出稿及批量下载提速，修复多处发布、视频处理与小说导出问题。
