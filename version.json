@@ -1,17 +1,23 @@
 {
-  "latest_version": "6.0.3",
-  "release_date": "2026-11-25",
+  "latest_version": "6.1.0",
+  "release_date": "2026-12-02",
   "force_update": false,
-  "title": "零创 v6.0.3 · AI 找选题与全网爆文筛选修复",
+  "title": "零创 v6.1.0 · 公众号合并直发、视频画面升级与零零小助手",
   "changelog": [
-    "修复了「AI 找选题」点击生成选题时报错无法出题的问题",
-    "修复了全网爆文连续切换筛选时旧结果覆盖及翻页误清空勾选的问题"
+    "新增了公众号多篇合并发表，最多 8 篇合为一条多图文，支持关闭群发保护后免扫码直发",
+    "新增了「零零」软件使用小助手，点侧栏零零可按页面快捷提问或直接咨询功能用法",
+    "新增了文章「一键排版美化」与公众号排版工作台，可预览换主题并锁死正文发稿字号",
+    "新增了视频模糊画框、顶部进度条与电影暗角特效，默认自动开启提升过审率与观感",
+    "新增了软件内免向导一键原地升级，后续版本更新无需再手动点安装向导",
+    "修复了公众号自动封面竖图裁头、多图文次条偶发漏封面及直接发表弹窗不生效的问题",
+    "修复了文章批量下载时浏览器标签页意外关闭导致任务中断报错的问题",
+    "优化了视频片头片尾默认 0.2 秒停顿吸附裁剪与收尾淡出，防切断人声与结尾突兀"
   ],
-  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.0.3.exe",
+  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.0.exe",
   "hot_update_zip_url": "",
   "min_hot_update_version": "3.5.14",
-  "sha256": "2d96fc7314b6fafd4980a28409171bb131f9b8d6e2c7bc3f2f5da2eb4b770710",
+  "sha256": "67d81ad1c553129bf7a4632a07d2e2525102c831d2ffe5981725754a09551676",
   "announcement": null,
   "sha256_zip": "",
-  "manifest_sig": "1pS0v8GlIFZH1vIa6enJk1Ry14GgNizzfebLHRIWPu3XNbPyQoizr5Sw9rU5k6xR4dX6OIxRrDarfpuzmQUKCw=="
+  "manifest_sig": "lzJjO8Z38VfqOvlHYjCEHLbGZnTTal1oHtdSNpGOfDtrHEG8//XNsAgImy5KmvXYV+Kwh62hB+k/wwCdLY+7DA=="
 }
