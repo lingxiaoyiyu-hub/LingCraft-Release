@@ -1,7 +1,7 @@
 {
   "latest_version": "6.1.1",
   "release_date": "2026-12-03",
-  "force_update": false,
+  "force_update": true,
   "title": "零创 v6.1.1 · 更新流程优化、二创防查重强化与多平台规则热适配",
   "changelog": [
     "修复了百家号视频发布在网络异常时先空启动浏览器才报错的问题，现提前拦截并明确提示",
@@ -16,5 +16,5 @@
   "sha256": "17904f84f8f1694d3aa900c2e8e0a2539a554e1e5266598d62b8fa15941c8c5c",
   "announcement": null,
   "sha256_zip": "",
-  "manifest_sig": "e9FWa1f5QhJOkSKFpmwxs1pzPDb0//2ZI2FpvhOCODIROj2Yhs7tG1umR7D7IYcvEohc2B0QlgUR0HUFtzdoDA=="
+  "manifest_sig": "PPu99WJxuiVa37XGMUBPpW4PiT1G9Y3eygA6x29MFzDhWIICfr1CRlSmDfeiK3HOMjGawQvgvjuN042RmHFACQ=="
 }
