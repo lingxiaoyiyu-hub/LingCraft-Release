@@ -1,20 +1,17 @@
 {
-  "latest_version": "6.1.1",
-  "release_date": "2026-12-03",
+  "latest_version": "6.1.2",
+  "release_date": "2026-12-05",
   "force_update": true,
-  "title": "零创 v6.1.1 · 更新流程优化、二创防查重强化与多平台规则热适配",
+  "title": "零创 v6.1.2 · 下线内置高级模型通道并优化模型配置迁移",
   "changelog": [
-    "修复了百家号视频发布在网络异常时先空启动浏览器才报错的问题，现提前拦截并明确提示",
-    "修复了小说章节生成与设定提取偶发报错信息不明确的问题，异常状态提示更清晰",
-    "优化了软件内更新安装流程，下载校验完成后自动弹出标准安装向导并预填原安装目录，升级更稳定可控",
-    "优化了爆文二创的改写防查重能力，强制重构开头切入与段落编排，降低与原文结构相似度",
-    "优化了爆文下载、多平台发布与小说创作的云端规则适配，平台页面改版时可即时热更新"
+    "更改了写作模型配置，下线原内置高级模型按次计费通道与次数兑换入口",
+    "优化了旧版配置迁移逻辑，曾选用高级模型的配置将自动切回平台标准模型，也可在自定义接口填入自备密钥"
   ],
-  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.1.exe",
+  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.2.exe",
   "hot_update_zip_url": "",
   "min_hot_update_version": "3.5.14",
-  "sha256": "17904f84f8f1694d3aa900c2e8e0a2539a554e1e5266598d62b8fa15941c8c5c",
+  "sha256": "5188914d3baba19109d83e1b4f5ae17a821851b1d296d0bad75bba98ce667505",
   "announcement": null,
   "sha256_zip": "",
-  "manifest_sig": "PPu99WJxuiVa37XGMUBPpW4PiT1G9Y3eygA6x29MFzDhWIICfr1CRlSmDfeiK3HOMjGawQvgvjuN042RmHFACQ=="
+  "manifest_sig": "Im5lK9KlQ6fYpdi6IC6iGUZGKJ53J0NwRNVCionnlgok4DOEoOKgZQWDZT+6d2G40gQyshZAtE0g8iEfqog5AA=="
 }
