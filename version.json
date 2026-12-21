@@ -1,19 +1,19 @@
 {
-  "latest_version": "6.1.3",
-  "release_date": "2026-12-09",
+  "latest_version": "6.1.4",
+  "release_date": "2026-12-21",
   "force_update": true,
-  "title": "零创 v6.1.3 · 修复公众号批量存草稿与配图显示问题，升级全新安装向导",
+  "title": "零创 v6.1.4 · 优化授权与创作网络连接稳定性，修复激活超时与标题加载失败问题",
   "changelog": [
-    "修复了微信公众号批量存草稿或合并多图文时报「运行配置尚未就绪」导致失败的问题",
-    "修复了长批量发布超过 30 分钟时，临近过期边界导致个别篇目偶发失败的问题",
-    "修复了快速连点多开导致采集文章列表全部显示「无配图」的问题",
-    "优化了 Windows 安装向导，全新简体中文界面、免权限默认安装且安装包体积缩减约 30%"
+    "修复了文章生成与会员激活时偶发「连接授权服务器超时」或「标题规则还没加载」的问题",
+    "修复了本机残留无效系统代理或梯子退出后导致软件无法联网激活与生成文章的问题",
+    "修复了旧版本触发升级要求时误报「标题规则还没加载」的问题，现明确提示升级指引",
+    "优化了授权与云端规则连接线路，默认优先直连高速通道并保留备用线路自动切换"
   ],
-  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.3.exe",
+  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/lingcraft-releases/resolve/master/LingCraft_Setup_v6.1.4.exe",
   "hot_update_zip_url": "",
   "min_hot_update_version": "3.5.14",
-  "sha256": "7e8ca30f3956c12faf98e4a23902d9fb6ee819a5ded59308ca6bf078217c7dbe",
+  "sha256": "cec7ac5b44eaad3a6211618cee999db4de94e03ae8c29b4f4f6576eded622900",
   "announcement": null,
   "sha256_zip": "",
-  "manifest_sig": "mjzJ2ExFbLTnHPOhnS/LkcRVCAz0isRO8wcU7b7++XHd2NPKPBosK6m5kdHwhuFQZabR+UiscqZ8oErM4eHLBw=="
+  "manifest_sig": "oExnlNBcCywR6h98ZjsICDkGJLCGceYVLG1QWqJzTlU/2qaN43nxCKHkpH0xE4i634uOGk2CNWtlG5UQCX5JCg=="
 }
